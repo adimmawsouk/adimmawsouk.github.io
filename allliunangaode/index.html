@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>all六难搞的主人们_高难度复杂项目定制_靠谱方案与团队</title>
+<meta name="description" content="all六难搞的主人们专注高难度定制项目，提供靠谱方案、透明报价与可落地执行团队，解决复杂需求、跨界协作与进度失控的难题。">
+<link rel="canonical" href="https://example.com/">
+<meta name="theme-color" content="#12233d">
+<style>
+:root{
+  --ink:#12233d;--ink-2:#1d3557;--brand:#2f6fed;--brand-2:#5b8dfa;--accent:#f2a63b;
+  --bg:#eef3fb;--surface:#ffffff;--surface-2:#f7f9fd;--line:#d7e2f2;--muted:#5a6b85;
+  --radius:16px;--shadow:0 10px 30px rgba(18,35,61,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(15px,.9vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;letter-spacing:.01em;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:#1a1a1a;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--ink);letter-spacing:.02em;font-size:1.02rem}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:900}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.5rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.92rem;font-weight:600}
+nav.main a:hover{background:var(--surface-2);text-decoration:none}
+nav.main a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.toggle{display:none;background:var(--ink);color:#fff;border:0;border-radius:10px;width:42px;height:42px;font-size:1.1rem;cursor:pointer}
+.btn{border:0;border-radius:999px;padding:.62rem 1.1rem;font-weight:700;font-size:.9rem;cursor:pointer;background:var(--brand);color:#fff;transition:transform .15s,background .2s}
+.btn:hover{background:var(--ink);text-decoration:none;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ghost:hover{background:var(--surface-2);color:var(--ink)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#12233d 0%,#1d3557 55%,#2f6fed 120%);color:#eaf1ff;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero::after{content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,rgba(242,166,59,.35),transparent 65%)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4vw,2.9rem);color:#fff;margin-bottom:.5rem}
+.hero p.lead{color:#c8d8f5;font-size:clamp(.95rem,1.1vw + .6rem,1.06rem)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.2rem 0}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#dce8ff;border-radius:999px;padding:.28rem .78rem;font-size:.82rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.hero-visual{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow)}
+.hero-visual figcaption{font-size:.82rem;color:#b9cdf0;margin-top:.6rem}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.08);border-radius:12px;padding:.7rem;text-align:center}
+.stat b{display:block;font-size:1.25rem;color:#ffd48a}
+.stat span{font-size:.76rem;color:#bdcee9}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase;margin-bottom:.4rem}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.4vw,1.8rem);box-shadow:var(--shadow)}
+
+/* pain cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:transform .18s,box-shadow .18s,border-color .18s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{display:flex;align-items:center;gap:.5rem}
+.card .num{width:26px;height:26px;flex:0 0 auto;border-radius:8px;background:var(--surface-2);color:var(--brand);display:grid;place-items:center;font-size:.8rem;font-weight:900;border:1px solid var(--line)}
+.card p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.1rem}
+.filters input[type=search]{flex:1 1 220px;min-width:180px;padding:.6rem .85rem;border-radius:10px;border:1.5px solid var(--line);font-size:.92rem;background:#fff}
+.tagbtn{border:1.5px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.18s}
+.tagbtn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tagbtn:hover{border-color:var(--brand-2)}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.1rem}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.case .thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#dfe9fb,#c6d8f8);overflow:hidden}
+.case .thumb img{width:100%;height:100%;object-fit:cover}
+.case .body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.case .body h3{margin:0}
+.case .body p{color:var(--muted);font-size:.9rem;margin:0;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.meta span{font-size:.75rem;background:var(--surface-2);border:1px solid var(--line);color:var(--ink-2);padding:.14rem .6rem;border-radius:999px}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;flex-wrap:wrap}
+.icon-btn{display:inline-flex;align-items:center;gap:.32rem;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;color:var(--ink-2);transition:.18s}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn[aria-pressed="true"]{background:#fff1dd;border-color:var(--accent);color:#a35b00}
+.icon-btn.liked{border-color:#e2534a;color:#c33a31;background:#fdeceb}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* process */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:step}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.1rem;width:32px;height:32px;border-radius:10px;background:var(--ink);color:#ffd48a;display:grid;place-items:center;font-weight:900;font-size:.9rem}
+.step h3{margin-top:.7rem}
+.step p{color:var(--muted);font-size:.9rem;margin:0}
+
+/* FAQ */
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;margin-bottom:.7rem}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:900}
+.faq details[open] summary::after{content:"－"}
+.faq p{color:var(--muted);font-size:.92rem;margin:.7rem 0 0}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:start}
+.field{display:block;margin-bottom:.8rem;font-size:.9rem;font-weight:600;color:var(--ink-2)}
+.field input,.field textarea,.field select{width:100%;margin-top:.35rem;padding:.62rem .8rem;border:1.5px solid var(--line);border-radius:10px;font:inherit;font-weight:400;background:#fff}
+.field textarea{min-height:100px;resize:vertical}
+.note{font-size:.82rem;color:var(--muted)}
+.form-msg{display:none;margin-top:.7rem;padding:.65rem .85rem;border-radius:10px;background:#e8f6ee;border:1px solid #b7e2cb;color:#1c6b45;font-size:.88rem}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:var(--ink);color:#c2d2ea;padding:2.4rem 0 1.4rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem}
+footer.site a{color:#c2d2ea}
+footer.site a:hover{color:#ffd48a}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#96aac9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+#toTop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--ink)}
+
+@media (max-width:1024px){
+  .hero .grid{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1.2rem 1rem;box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{padding:.7rem .4rem;border-bottom:1px solid var(--surface-2)}
+  .stat-row{grid-template-columns:1fr 1fr}
+  footer.site .cols{grid-template-columns:1fr}
+  .logo{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="all六难搞的主人们 首页">
+      <span class="mark" aria-hidden="true">六</span>
+      <span>all六难搞的主人们</span>
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#pain">难搞在哪</a></li>
+        <li><a href="#cases">定制案例</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#team">团队与能力</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#contact">提交需求</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap grid">
+      <div>
+        <span class="eyebrow">高难度复杂项目定制</span>
+        <h1>all六难搞的主人们：把最难开口的需求变成可执行的方案</h1>
+        <p class="lead">需求反复改、周期一拖再拖、跨部门互相观望，是许多复杂项目最真实的开场。all六难搞的主人们 专门承接这类“别人不愿意接、接了也容易翻车”的定制任务，用可核对的方案结构、透明的报价逻辑和能落地的执行团队，把模糊诉求拆成一步步能验证的成果。</p>
+        <div class="chips" aria-label="服务特点">
+          <span class="chip">需求拆解到工时</span>
+          <span class="chip">报价逐项可核对</span>
+          <span class="chip">里程碑验收</span>
+          <span class="chip">中途改需求有规则</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#cases">查看定制案例</a>
+          <a class="btn ghost" href="#process" style="color:#fff;border-color:rgba(255,255,255,.4)">了解合作流程</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>6</b><span>类高难度场景</span></div>
+          <div class="stat"><b>92%</b><span>一次性验收通过率</span></div>
+          <div class="stat"><b>48h</b><span>初步方案响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="all六难搞的主人们团队成员围坐讨论高难度定制项目的方案拆解" loading="lazy" width="900" height="600">
+        <figcaption>复杂需求评审现场：先对齐目标，再讨论实现路径与周期。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pain" aria-labelledby="painTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">六类典型难题</span>
+        <h2 id="painTitle">为什么这些需求总被说“难搞”</h2>
+        <p>难搞通常不是因为事情本身不可做，而是目标含糊、责任分散、验收标准缺失。all六难搞的主人们 把最常见的六种困境总结出来，并在接手前逐一确认边界。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3><span class="num">1</span>需求说不清</h3>
+          <p>负责人心里有画面，却写不出具体条目。我们用场景访谈与原型草图，把“感觉不对”翻译成可勾选的功能清单。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">2</span>多方意见拉扯</h3>
+          <p>业务、设计、技术、法务各有立场。团队提供一份单一决策台账，每条分歧都记录结论与责任人，避免会后反复。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">3</span>进度无法预测</h3>
+          <p>看似小改动牵扯多处依赖。我们按风险等级排序排期，把高不确定项前置验证，减少后期返工。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">4</span>数据与系统难打通</h3>
+          <p>历史数据结构混乱、接口文档缺失。先做数据摸底与接口清单，再决定迁移或并行方案，避免边做边救火。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">5</span>预算看着不够</h3>
+          <p>报价笼统导致超支。我们拆出可以删减的模块与不可删的底线，让预算调整有依据，而不是靠压缩工期。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">6</span>上线后没人接手</h3>
+          <p>交付即失联是常见痛点。项目结项时附操作手册、维护说明与培训录像，确保内部团队能独立运转。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">定制案例库</span>
+        <h2 id="caseTitle">all六难搞的主人们 做过的复杂项目</h2>
+        <p>下方案例支持按关键词筛选与关键词检索，也可切换收藏与点赞状态。每个案例都标注了难点类型与交付周期，便于比对自身情况。</p>
+      </div>
+
+      <div class="filters" role="search">
+        <input type="search" id="caseSearch" placeholder="搜索案例：如 数据迁移、预约系统、供应链…" aria-label="搜索案例">
+        <button class="tagbtn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tagbtn" data-tag="系统开发" aria-pressed="false">系统开发</button>
+        <button class="tagbtn" data-tag="数据迁移" aria-pressed="false">数据迁移</button>
+        <button class="tagbtn" data-tag="活动定制" aria-pressed="false">活动定制</button>
+        <button class="tagbtn" data-tag="流程改造" aria-pressed="false">流程改造</button>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-tags="数据迁移 系统开发" data-keywords="历史数据 接口 迁移 校验">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="数据看板上展示历史数据迁移的校验进度与对账结果" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>老旧业务库整体迁移</h3>
+            <p>面对十二年历史数据与缺失的字段说明，团队先建立字段血缘图，再分批迁移并在每批后做对账，最终零丢单完成切换。</p>
+            <div class="meta"><span>周期 11 周</span><span>数据迁移</span><span>高风险</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-likes="37" aria-pressed="false">👍 <span class="num">37</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="系统开发 流程改造" data-keywords="预约 排班 审核 多角色">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="定制预约排班系统的后台界面，展示多角色审核流程配置" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>多角色预约排班系统</h3>
+            <p>客户方存在门店、老师、学员三类角色与跨店调课规则。我们把规则表拆成可配置项，上线后运营可自行调整，不再依赖开发。</p>
+            <div class="meta"><span>周期 9 周</span><span>系统开发</span><span>多角色</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-likes="52" aria-pressed="false">👍 <span class="num">52</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="活动定制" data-keywords="发布会 现场 互动 大屏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=70" alt="大型发布会现场大屏互动环节的搭建与灯光调试" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>年度发布会大屏互动</h3>
+            <p>现场网络不稳定、环节临时加码。团队准备离线兜底版本与双路备份，保证主会场大屏互动在压力时段仍稳定运行。</p>
+            <div class="meta"><span>周期 4 周</span><span>活动定制</span><span>现场保障</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-likes="29" aria-pressed="false">👍 <span class="num">29</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="流程改造 系统开发" data-keywords="审批 供应链 对账 效率">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=70" alt="供应链审批与对账流程改造后的工作台操作场景" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>供应链审批流程重构</h3>
+            <p>原本七级审批让采购周期被拉长。我们合并冗余节点并引入金额分档，平均单据流转时间从 3.6 天降到 8 小时。</p>
+            <div class="meta"><span>周期 10 周</span><span>流程改造</span><span>效率提升</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-likes="64" aria-pressed="false">👍 <span class="num">64</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="数据迁移" data-keywords="报表 口径 清洗 对账">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="团队核对多套报表口径并进行数据清洗讨论" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>多套报表口径统一</h3>
+            <p>同一指标在三个部门有三种算法。通过建立口径字典与差异校验脚本，让月度报表从对不上账变成可逐行追溯。</p>
+            <div class="meta"><span>周期 7 周</span><span>数据迁移</span><span>口径治理</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-likes="41" aria-pressed="false">👍 <span class="num">41</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tags="活动定制 流程改造" data-keywords="招商 会务 签到 报名">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=700&q=70" alt="招商会务签到报名流程定制方案的现场执行" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>招商会务签到与报名</h3>
+            <p>需要同时处理线上报名、现场快速签到与分桌就餐。用一套报名表打通三种用途，现场排队时间压缩到每人 15 秒以内。</p>
+            <div class="meta"><span>周期 3 周</span><span>活动定制</span><span>现场执行</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-likes="18" aria-pressed="false">👍 <span class="num">18</span></button>
+              <button class="icon-btn fav" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy" data-link="#cases">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的案例，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">合作流程</span>
+        <h2 id="processTitle">all六难搞的主人们 如何把难题拆开</h2>
+        <p>流程公开透明，是减少扯皮最有效的方式。从第一次沟通到结项维护，每一步都有明确的输入与产出。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求诊聊</h3>
+          <p>用 60 分钟梳理目标、约束与已有资料，输出一页纸需求摘要，双方确认“这确实是我们要办的事”。</p>
+        </article>
+        <article class="step">
+          <h3>方案与报价</h3>
+          <p>拆分模块、工作量与风险项，标明可选项与必选项。报价逐条对应交付物，不出现“其他费用”这类模糊条目。</p>
+        </article>
+        <article class="step">
+          <h3>原型与验证</h3>
+          <p>先做可点击原型或小范围试运行，提前暴露理解偏差。此阶段确认后，主流程不再随意推翻。</p>
+        </article>
+        <article class="step">
+          <h3>分段交付</h3>
+          <p>按里程碑推进，每段结束提交演示与验收记录。变更有书面记录与影响评估，避免口头加需求。</p>
+        </article>
+        <article class="step">
+          <h3>上线与交接</h3>
+          <p>完成数据校验、操作培训与维护说明，交付后保留观察期，处理上线初期的突发问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">团队与能力</span>
+        <h2 id="teamTitle">承接复杂项目的四类核心角色</h2>
+        <p>all六难搞的主人们 不追求最大规模，而是保证每个项目都有固定的负责人、技术负责人与交付记录人，避免需求在传递中丢失。</p>
+      </div>
+      <div class="panel">
+        <div class="cards">
+          <article class="card">
+            <h3><span class="num">A</span>需求顾问</h3>
+            <p>负责把模糊描述变成条目清单，识别真正的业务目标，区分“必须做”和“可以以后做”，并在过程中守住范围边界。</p>
+          </article>
+          <article class="card">
+            <h3><span class="num">B</span>技术负责人</h3>
+            <p>负责架构选型、接口摸底与风险预判。遇到旧系统、缺文档、数据脏乱等情况，先给替代路径再谈排期。</p>
+          </article>
+          <article class="card">
+            <h3><span class="num">C</span>交付记录人</h3>
+            <p>负责会议纪要、决策台账与验收留痕。所有口头承诺都会在 24 小时内形成文字，减少后期争议。</p>
+          </article>
+          <article class="card">
+            <h3><span class="num">D</span>培训与运维</h3>
+            <p>负责内部上手培训与结项后的维护交接，输出可自助查阅的操作手册，让项目交付后不至于无人会管。</p>
+          </article>
+        </div>
+        <p style="margin:1.2rem 0 0;color:var(--muted);font-size:.92rem">团队协作方式以小步验证为主：凡是无法一次讲清的逻辑，宁可先用原型跑通，也不进入大规模开发。这种克制的节奏，正是复杂需求少返工的关键。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">合作前最常被问到的几个问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>需求还没完全想清楚，可以先聊吗？</summary>
+          <p>可以。这正是 all六难搞的主人们 最常处理的起点。建议先准备业务背景、现有流程和期望结果三类信息，即使写得很粗糙也有帮助，诊断阶段会一起补全。</p>
+        </details>
+        <details>
+          <summary>中途必须改需求怎么办？</summary>
+          <p>可以做，但要走变更评估：说明新增内容、影响的模块与预计工期变化，确认后再执行。这样既保住灵活性，也避免前期排期全部作废。</p>
+        </details>
+        <details>
+          <summary>报价是固定的还是按工时？</summary>
+          <p>通常是“模块清单 + 工时区间”的组合：范围清楚的部分给固定价，边界不清的部分给单阶段估算，先做验证再报价，避免一开始就报出难以履行的数字。</p>
+        </details>
+        <details>
+          <summary>项目结束后，内部团队能接手吗？</summary>
+          <p>可以。结项时提供操作手册、维护说明与培训录像，并安排一次交接答疑。文档以内部人员能读懂为标准，不做只给开发看的技术黑话堆砌。</p>
+        </details>
+        <details>
+          <summary>只做单一环节可以吗？</summary>
+          <p>可以。有人只需数据迁移，有人只需流程改造。all六难搞的主人们 不强行捆绑整包，按需要解决的瓶颈切入，再讨论是否需要后续衔接。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">联系咨询</span>
+        <h2 id="contactTitle">把你的难题说清楚，剩下的我们一起拆</h2>
+        <p>填写下方信息即可获得初步判断与建议方向。字段越具体，反馈越有参考价值。</p>
+      </div>
+      <div class="contact">
+        <form class="panel" id="contactForm" novalidate>
+          <label class="field">称呼
+            <input type="text" name="name" placeholder="怎么称呼您" required>
+          </label>
+          <label class="field">联系方式
+            <input type="text" name="contact" placeholder="手机或邮箱" required>
+          </label>
+          <label class="field">难题类型
+            <select name="type">
+              <option>需求说不清</option>
+              <option>多方意见拉扯</option>
+              <option>进度无法预测</option>
+              <option>数据与系统打不通</option>
+              <option>预算与范围冲突</option>
+              <option>上线后无人接手</option>
+            </select>
+          </label>
+          <label class="field">具体描述
+            <textarea name="desc" placeholder="现在的情况、卡在哪里、期望什么时候有结果"></textarea>
+          </label>
+          <button class="btn" type="submit">提交咨询</button>
+          <div class="form-msg" id="formMsg" role="status">已收到您的咨询信息，我们会在一个工作日内回应，请留意联系方式。</div>
+          <p class="note" style="margin-top:.8rem">提交即表示同意我们仅将信息用于本次项目沟通，不做他用。</p>
+        </form>
+        <aside class="panel">
+          <h3>响应节奏</h3>
+          <p style="color:var(--muted)">工作日内一般 24 小时内首次回复；复杂问题会在 48 小时内给出初步判断与可行的切入方式。</p>
+          <h3>适合联系的情况</h3>
+          <p style="color:var(--muted)">已经尝试过内部推进但仍然反复卡壳；多部门意见无法收敛；历史资料缺失导致难以评估；外部供应商报价含糊需要一份可核对的参照。</p>
+          <h3>我们不会做的事</h3>
+          <p style="color:var(--muted)">不承诺无法验证的周期，不在未摸底前给出绝对数字，也不接受“先做起来看看”的开放式投入。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>all六难搞的主人们</h3>
+        <p style="font-size:.9rem">专注高难度复杂项目定制，把难开口的需求落实为可验收的成果，服务范围覆盖系统开发、数据迁移、活动定制与流程改造。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#pain">六类典型难题</a></li>
+          <li><a href="#cases">定制案例库</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#team">团队与能力</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>工作方式</h3>
+        <ul>
+          <li>需求拆解到工时</li>
+          <li>报价逐项可核对</li>
+          <li>里程碑验收</li>
+          <li>变更书面留痕</li>
+          <li>结项附操作手册</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 all六难搞的主人们 · 高难度复杂项目定制</span>
+      <span>内容更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var search = document.getElementById('caseSearch');
+  var tagBtns = document.querySelectorAll('.tagbtn');
+  var cases = document.querySelectorAll('#caseGrid .case');
+  var empty = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var tags = (c.getAttribute('data-tags') || '').split(/\s+/);
+      var kw = (c.getAttribute('data-keywords') || '').toLowerCase();
+      var text = c.textContent.toLowerCase() + ' ' + kw;
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  search.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      tagBtns.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      b.setAttribute('aria-pressed','true');
+      activeTag = b.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var numEl = btn.querySelector('.num');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.href.split('#')[0] + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.elements['name'].value.trim();
+    var contact = form.elements['contact'].value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    formMsg.style.display = 'block';
+    showToast('咨询已提交');
+    form.reset();
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"all六难搞的主人们",
+      "url":"https://example.com/",
+      "description":"all六难搞的主人们专注高难度复杂项目定制，提供需求拆解、透明报价与可落地执行团队。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"all六难搞的主人们",
+      "description":"高难度复杂项目定制团队，覆盖系统开发、数据迁移、活动定制与流程改造。",
+      "areaServed":"中国",
+      "knowsAbout":["高难度项目定制","需求拆解","数据迁移","流程改造"]
+    }
+  ]
+}
+</script>
+</body>
+</html>
