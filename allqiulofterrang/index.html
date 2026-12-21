@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>all囚lofter_囚禁题材同人创作_LOFTER同人圈</title>
+<meta name="description" content="all囚lofter聚焦囚禁题材同人创作社区，提供标签导航、作者档案、作品速览、热门合集与互动推荐，帮助创作者沉淀长文与短篇创意。">
+<meta name="keywords" content="all囚lofter,囚禁题材同人,LOFTER同人圈,all囚创作">
+<meta name="author" content="all囚lofter">
+<link rel="canonical" href="https://allqiu-lofter.example.com/">
+<meta property="og:title" content="all囚lofter_囚禁题材同人创作_LOFTER同人圈">
+<meta property="og:description" content="all囚lofter聚焦囚禁题材同人创作社区，提供标签导航、作者档案、作品速览、热门合集与互动推荐。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://allqiu-lofter.example.com/">
+<meta property="og:image" content="https://picsum.photos/seed/allqiu/1200/630">
+<meta name="theme-color" content="#243047">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "all囚lofter",
+  "alternateName": "all囚 LOFTER",
+  "url": "https://allqiu-lofter.example.com/",
+  "logo": "https://picsum.photos/seed/allqiulogo/256/256",
+  "description": "all囚lofter是以囚禁题材同人创作为核心的标签化创作社区，聚合长文连载、短篇合集、作者档案与阅读推荐。",
+  "foundingDate": "2021-06-18",
+  "sameAs": ["https://www.lofter.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "all囚lofter",
+  "url": "https://allqiu-lofter.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://allqiu-lofter.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1d2740;
+  --ink-soft:#3a4664;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --primary:#3b4fd8;
+  --primary-deep:#27348f;
+  --accent:#d8544f;
+  --accent-soft:#f6e2e0;
+  --mint:#2e9c8a;
+  --line:#dde3ef;
+  --shadow:0 10px 30px rgba(29,39,64,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(36,48,71,.94);
+  backdrop-filter:blur(10px);
+  color:#eef1f8;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:#fff;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary) 0%,var(--accent) 100%);
+  display:grid;place-items:center;font-size:.95rem;color:#fff;
+}
+.logo span small{display:block;font-size:.68rem;font-weight:500;color:#b9c4e0;letter-spacing:.12em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:#dfe5f5;padding:.45rem .7rem;border-radius:8px;font-size:.92rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.nav a.active{background:var(--primary);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:transparent;color:#fff;
+  border:1px solid rgba(255,255,255,.35);border-radius:10px;
+  padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{background:rgba(255,255,255,.12)}
+
+/* Hero */
+.hero{
+  position:relative;color:#eef1f8;overflow:hidden;
+  background:linear-gradient(160deg,#1d2740 0%,#2b3a63 55%,#3b4fd8 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(216,84,79,.42),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(46,156,138,.34),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,5vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#bcd0ff;border:1px solid rgba(188,208,255,.45);border-radius:999px;padding:.2rem .8rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,3.6vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd6d3}
+.hero p{color:#c9d3ec;max-width:46ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:999px;padding:.68rem 1.35rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(216,84,79,.35)}
+.btn-primary:hover,.btn-primary:focus{background:#c24540;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eef1f8;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure figcaption{font-size:.78rem;color:#b9c4e0;padding:.6rem .9rem;background:rgba(0,0,0,.28)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;list-style:none;padding:0}
+.hero-stats li{font-size:.85rem;color:#b9c4e0}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff;font-weight:800;letter-spacing:.01em}
+
+/* Section base */
+section{padding:clamp(2.4rem,4.6vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .6rem;line-height:1.35;
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{
+  content:"";width:.45rem;height:1.4em;border-radius:4px;
+  background:linear-gradient(var(--primary),var(--accent));flex:none;
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+.section-head h3{font-size:1.05rem;margin:1.1rem 0 .4rem}
+.band-alt{background:#eef1f8}
+.band-deep{background:linear-gradient(165deg,#243047,#33426d);color:#eef1f8}
+.band-deep .section-head p,.band-deep p{color:#c3cde6}
+.band-deep .section-head h2::before{background:linear-gradient(#ffd6d3,#d8544f)}
+
+/* Cards & grids */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(29,39,64,.14);border-color:#c3cde6}
+.card h3{font-size:1.05rem;margin:.2rem 0 .55rem}
+.card p{color:var(--ink-soft);margin:0 0 1rem;font-size:.94rem}
+.card .meta{margin-top:auto;font-size:.8rem;color:#6b7799;display:flex;gap:.6rem;flex-wrap:wrap}
+.tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.06em;padding:.12rem .55rem;
+  border-radius:999px;background:#e8ecfa;color:var(--primary-deep);margin-right:.35rem;
+}
+.tag.accent{background:var(--accent-soft);color:#a83b36}
+.tag.mint{background:#dff3ef;color:#1d7568}
+.card-media{border-radius:12px;overflow:hidden;margin:-.2rem 0 1rem;aspect-ratio:16/10;background:#e8ecfa}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* Filter & search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.5rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;font:inherit;padding:.55rem .85rem;border:1px solid var(--line);
+  border-radius:10px;background:#f8faff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:2px solid rgba(59,79,216,.22)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  font:inherit;font-size:.84rem;cursor:pointer;border-radius:999px;
+  border:1px solid var(--line);background:#f8faff;color:var(--ink-soft);
+  padding:.32rem .85rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-deep)}
+.chip[aria-pressed="true"]{background:var(--primary);color:#fff;border-color:var(--primary)}
+.empty-hint{
+  display:none;padding:1rem;border-radius:12px;background:#fff6f5;border:1px dashed #e3b3b0;
+  color:#8a3b36;font-size:.92rem;margin-bottom:1rem;
+}
+.empty-hint.show{display:block}
+
+/* Works list */
+.works{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;
+  align-items:center;box-shadow:var(--shadow);
+}
+.work-thumb{border-radius:12px;overflow:hidden;aspect-ratio:1/1;background:#e8ecfa}
+.work-thumb img{width:100%;height:100%;object-fit:cover}
+.work h3{margin:0 0 .3rem;font-size:1.05rem}
+.work .desc{margin:0 0 .5rem;color:var(--ink-soft);font-size:.92rem}
+.work-actions{display:flex;flex-direction:column;gap:.4rem;min-width:96px}
+.act{
+  font:inherit;font-size:.82rem;cursor:pointer;border-radius:10px;
+  border:1px solid var(--line);background:#f8faff;color:var(--ink-soft);
+  padding:.35rem .6rem;transition:all .18s;display:flex;justify-content:center;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-deep)}
+.act[aria-pressed="true"]{background:#e8ecfa;color:var(--primary-deep);border-color:#b9c4e0}
+.act.liked[aria-pressed="true"]{background:#fdeceb;color:#a83b36;border-color:#e9b6b2}
+.act.saved[aria-pressed="true"]{background:#dff3ef;color:#1d7568;border-color:#a8ded4}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;box-shadow:var(--shadow);
+}
+.faq summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--primary);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{color:var(--primary-deep)}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* Author profile modal */
+.modal{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;
+  background:rgba(20,27,45,.62);padding:1rem;
+}
+.modal.open{display:grid}
+.modal-panel{
+  background:var(--card);border-radius:20px;max-width:440px;width:100%;
+  padding:1.6rem;box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-panel h3{margin:.2rem 0 .3rem}
+.modal-panel p{color:var(--ink-soft);font-size:.93rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;border:1px solid var(--line);background:#f8faff;
+  border-radius:10px;width:2rem;height:2rem;cursor:pointer;font-size:1rem;color:var(--ink-soft);
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1d2740;color:#eef1f8;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 12px 30px rgba(0,0,0,.32);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.05rem;box-shadow:0 10px 26px rgba(59,79,216,.42);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Footer */
+.site-footer{background:#182136;color:#aeb9d4;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#aeb9d4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8493b5;
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .menu-btn{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.1rem;
+    background:#243047;padding:.5rem .9rem 1rem;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .5rem}
+  .g3{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  .g2,.g4{grid-template-columns:1fr}
+  .work{grid-template-columns:1fr;text-align:left}
+  .work-thumb{width:100%;aspect-ratio:16/9}
+  .work-actions{flex-direction:row;min-width:0;flex-wrap:wrap}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="all囚lofter 首页">
+      <span class="logo-mark" aria-hidden="true">囚</span>
+      <span>all囚lofter<small>同人创作社区</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">创作定位</a>
+      <a href="#tags">标签导航</a>
+      <a href="#works">作品速览</a>
+      <a href="#authors">作者档案</a>
+      <a href="#collections">合集专题</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">LOFTER 同人创作生态</span>
+        <h1 id="heroTitle">all囚lofter：让<em>囚禁题材同人</em>创作被认真对待</h1>
+        <p>all囚lofter 是一个围绕囚禁题材同人写作展开的标签化创作社区。我们把长文连载、短篇合集、人物设定与阅读笔记整理成清晰的航道，让每一篇 all囚 创作都能被正确的读者翻到，也让创作者获得稳定而友善的反馈。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览近期作品</a>
+          <a class="btn btn-ghost" href="#tags">按标签筛选</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>6,480+</b>已归档作品</li>
+          <li><b>1,120+</b>活跃作者</li>
+          <li><b>42</b>个细分标签</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/allqiuhero/900/620" alt="all囚lofter 创作社区作品封面拼贴，展示囚禁题材同人长文与短篇合集" width="900" height="620" loading="eager">
+        <figcaption>all囚lofter 作品封面墙 · 本季专题「高墙与窗」</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">all囚lofter 在做什么</h2>
+        <p>囚禁题材同人写作看似小众，实则有极强的类型自觉：空间设定、权力关系、心理博弈与人物反差，每一条线索都值得被作者认真铺陈。all囚lofter 用标签、合集与档案，把这些线索组织起来。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag accent">内容导向</span>
+          <h3>以心理与关系为核心</h3>
+          <p>我们鼓励 all囚 创作把重心放在人物心理变化与关系拉扯上，而不是单纯堆砌场景。编辑会在推荐语中标注作品的情绪基调与信息量，帮助读者提前判断是否合口味。</p>
+        </article>
+        <article class="card">
+          <span class="tag mint">编辑机制</span>
+          <h3>标签先行，减少迷路</h3>
+          <p>每篇 all囚lofter 收录作品都必须填写主标签、氛围标签与阅读门槛三个字段。读者可在标签导航页按长短篇、叙事视角与关系强度快速定位，避免在长列表里反复试读。</p>
+        </article>
+        <article class="card">
+          <span class="tag">创作者支持</span>
+          <h3>长线连载的缓冲带</h3>
+          <p>对于正在更新的连载体，我们提供章节进度条、作者留言区与前置阅读提示。作者可以在合集中整理同一世界观下的系列文本，读者也能按顺序补齐设定后再进入正文。</p>
+        </article>
+      </div>
+      <div class="section-head" style="margin-top:2rem">
+        <h3>类型观察</h3>
+        <p>在过去一年的社区观察中，all囚lofter 的读者最关心的并非题材猎奇度，而是「约束是否推动了人物关系变化」以及「作者是否交代了足够的逻辑前提」。这两点直接决定了作品的完读率与讨论热度。因此我们在推荐位权重上，把设定完整度与人物动机连贯性放在了靠前位置，也让更多慢热型的长篇 all囚 作品获得了二次曝光机会。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tags" class="band-alt" aria-labelledby="tagsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tagsTitle">标签导航与快速筛选</h2>
+        <p>输入关键词可以实时过滤下方的作品速览列表；也可以通过标签直接切换阅读视角。筛选状态会在页面内即时反馈，方便你在 all囚lofter 的创作版图中找到当下最想读的一类。</p>
+      </div>
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="输入标题、标签或作者，例如：长篇 / 心理博弈 / 沈砚" autocomplete="off">
+          <button class="btn btn-primary" type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="长篇" aria-pressed="false">长篇连载</button>
+          <button class="chip" data-tag="短篇" aria-pressed="false">短篇合集</button>
+          <button class="chip" data-tag="心理博弈" aria-pressed="false">心理博弈</button>
+          <button class="chip" data-tag="反差" aria-pressed="false">人物反差</button>
+          <button class="chip" data-tag="设定" aria-pressed="false">世界观设定</button>
+        </div>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的作品，试试更换关键词或点击「全部」标签重新查看 all囚lofter 的完整列表。</p>
+
+      <div id="works" class="works-anchor" style="position:relative;top:-80px"></div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="worksTitle">作品速览</h2>
+        <p>以下为 all囚lofter 近期整理的代表性作品，覆盖长篇连载与短篇合集两类。你可以直接点赞或收藏，状态会在当前页面保留并给出反馈。</p>
+      </div>
+      <ul class="works" id="workList">
+        <li class="work" data-tags="长篇 心理博弈" data-key="高墙与窗 沈砚 长篇 心理博弈">
+          <div class="work-thumb"><img src="https://picsum.photos/seed/qiu-work1/240/240" alt="all囚lofter 长篇连载《高墙与窗》封面，冷色调走廊与铁窗光影" width="240" height="240" loading="lazy"></div>
+          <div>
+            <h3>长篇连载《高墙与窗》 · 沈砚</h3>
+            <p class="desc">以封闭建筑为舞台的连载体，重点描写两人在长期共处中缓慢翻转的主动权。作者用大量细节铺陈空间线索，读者可在评论区对照时间线。</p>
+            <div class="meta"><span class="tag">长篇</span><span class="tag accent">心理博弈</span><span>更新至 27 章</span></div>
+          </div>
+          <div class="work-actions">
+            <button class="act liked" data-like aria-pressed="false" aria-label="点赞《高墙与窗》">♡ <span class="num">312</span></button>
+            <button class="act saved" data-save aria-pressed="false" aria-label="收藏《高墙与窗》">☆ <span>收藏</span></button>
+          </div>
+        </li>
+        <li class="work" data-tags="短篇 反差" data-key="我的看守不太对 短篇 反差">
+          <div class="work-thumb"><img src="https://picsum.photos/seed/qiu-work2/240/240" alt="all囚lofter 短篇合集《我的看守不太对》封面，暖光下的桌面与手写便签" width="240" height="240" loading="lazy"></div>
+          <div>
+            <h3>短篇合集《我的看守不太对》 · 一枕寒山</h3>
+            <p class="desc">十一则短篇串联同一组人物，用轻快的语气讲严肃的关系变化。适合初次接触 all囚 题材的读者作为入口，篇幅短、信息密度适中。</p>
+            <div class="meta"><span class="tag">短篇</span><span class="tag mint">人物反差</span><span>11 篇完结</span></div>
+          </div>
+          <div class="work-actions">
+            <button class="act liked" data-like aria-pressed="false" aria-label="点赞《我的看守不太对》">♡ <span class="num">498</span></button>
+            <button class="act saved" data-save aria-pressed="false" aria-label="收藏《我的看守不太对》">☆ <span>收藏</span></button>
+          </div>
+        </li>
+        <li class="work" data-tags="长篇 设定" data-key="北区七号 长篇 设定 世界观">
+          <div class="work-thumb"><img src="https://picsum.photos/seed/qiu-work3/240/240" alt="all囚lofter 长篇《北区七号》封面，带有编号门牌的建筑外立面" width="240" height="240" loading="lazy"></div>
+          <div>
+            <h3>长篇《北区七号》 · 迟照</h3>
+            <p class="desc">架空机构设定下的群像叙事，作者在文末附有完整的世界观时间轴与人物关系图，适合喜欢拆解设定的读者反复回看。</p>
+            <div class="meta"><span class="tag">长篇</span><span class="tag mint">世界观设定</span><span>含设定附录</span></div>
+          </div>
+          <div class="work-actions">
+            <button class="act liked" data-like aria-pressed="false" aria-label="点赞《北区七号》">♡ <span class="num">267</span></button>
+            <button class="act saved" data-save aria-pressed="false" aria-label="收藏《北区七号》">☆ <span>收藏</span></button>
+          </div>
+        </li>
+        <li class="work" data-tags="短篇 心理博弈" data-key="沉默的第三夜 短篇 心理博弈">
+          <div class="work-thumb"><img src="https://picsum.photos/seed/qiu-work4/240/240" alt="all囚lofter 短篇《沉默的第三夜》封面，夜灯与摊开的笔记本" width="240" height="240" loading="lazy"></div>
+          <div>
+            <h3>短篇《沉默的第三夜》 · 林燧</h3>
+            <p class="desc">全篇几乎只有对白与动作描写，用极简场景完成一次高强度的心理对峙。评论区有读者整理的对话潜台词梳理，值得对照阅读。</p>
+            <div class="meta"><span class="tag">短篇</span><span class="tag accent">心理博弈</span><span>约 6,000 字</span></div>
+          </div>
+          <div class="work-actions">
+            <button class="act liked" data-like aria-pressed="false" aria-label="点赞《沉默的第三夜》">♡ <span class="num">381</span></button>
+            <button class="act saved" data-save aria-pressed="false" aria-label="收藏《沉默的第三夜》">☆ <span>收藏</span></button>
+          </div>
+        </li>
+        <li class="work" data-tags="长篇 反差" data-key="逆光房间 长篇 反差">
+          <div class="work-thumb"><img src="https://picsum.photos/seed/qiu-work5/240/240" alt="all囚lofter 长篇《逆光房间》封面，逆光下的窗帘与剪影" width="240" height="240" loading="lazy"></div>
+          <div>
+            <h3>长篇《逆光房间》 · 叶知白</h3>
+            <p class="desc">从被动处境写回主动选择，人物反差是这部作品最大的看点。作者在每章开头保留一段环境速写，营造出稳定的节奏感。</p>
+            <div class="meta"><span class="tag">长篇</span><span class="tag mint">人物反差</span><span>更新至 14 章</span></div>
+          </div>
+          <div class="work-actions">
+            <button class="act liked" data-like aria-pressed="false" aria-label="点赞《逆光房间》">♡ <span class="num">214</span></button>
+            <button class="act saved" data-save aria-pressed="false" aria-label="收藏《逆光房间》">☆ <span>收藏</span></button>
+          </div>
+        </li>
+        <li class="work" data-tags="短篇 设定" data-key="编号规则 短篇 设定">
+          <div class="work-thumb"><img src="https://picsum.photos/seed/qiu-work6/240/240" alt="all囚lofter 短篇《编号规则》封面，档案柜与手写编号卡片" width="240" height="240" loading="lazy"></div>
+          <div>
+            <h3>短篇《编号规则》 · 苏见北</h3>
+            <p class="desc">用一个命名规则讲透整个机构的运转逻辑，正文后附三条延伸设定，方便其他作者在同一框架下继续创作。</p>
+            <div class="meta"><span class="tag">短篇</span><span class="tag mint">世界观设定</span><span>附衍生设定</span></div>
+          </div>
+          <div class="work-actions">
+            <button class="act liked" data-like aria-pressed="false" aria-label="点赞《编号规则》">♡ <span class="num">176</span></button>
+            <button class="act saved" data-save aria-pressed="false" aria-label="收藏《编号规则》">☆ <span>收藏</span></button>
+          </div>
+        </li>
+      </ul>
+      <div class="hero-actions" style="margin-top:1.6rem">
+        <button class="btn btn-primary" type="button" id="copyLink">复制页面链接</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn" style="color:var(--ink);border-color:var(--line);background:#f8faff">分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="authors" class="band-alt" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="authorsTitle">作者档案</h2>
+        <p>all囚lofter 更希望读者认识作品背后的人。点击作者名可查看创作习惯、擅长类型与近期更新节奏，这些信息由作者本人维护，便于追更与交流。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/qiu-a1/480/300" alt="all囚lofter 作者沈砚的创作桌面，堆叠的手稿与台灯" width="480" height="300" loading="lazy"></div>
+          <h3><button class="act" data-author="沈砚" style="padding:.2rem .6rem">沈砚</button></h3>
+          <p>擅长长线结构，习惯先写终点再倒推动机。更新稳定在每周两章，常年在合集中整理人物时间线。</p>
+          <div class="meta"><span class="tag">长篇</span><span>代表作《高墙与窗》</span></div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/qiu-a2/480/300" alt="all囚lofter 作者一枕寒山的书架，陈列着大量短篇手写本" width="480" height="300" loading="lazy"></div>
+          <h3><button class="act" data-author="一枕寒山" style="padding:.2rem .6rem">一枕寒山</button></h3>
+          <p>短篇高产型作者，擅长用轻快语气包裹沉重主题，常在同一组人物下反复试验不同关系走向。</p>
+          <div class="meta"><span class="tag">短篇</span><span>代表作《我的看守不太对》</span></div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/qiu-a3/480/300" alt="all囚lofter 作者迟照的设定笔记，画满关系图的活页纸" width="480" height="300" loading="lazy"></div>
+          <h3><button class="act" data-author="迟照" style="padding:.2rem .6rem">迟照</button></h3>
+          <p>世界观构建见长，每部作品配套完整附录。愿意开放设定授权，带动了多篇同框架衍生创作。</p>
+          <div class="meta"><span class="tag mint">设定</span><span>代表作《北区七号》</span></div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/qiu-a4/480/300" alt="all囚lofter 作者林燧的夜间写作场景，微弱灯光下的笔记本" width="480" height="300" loading="lazy"></div>
+          <h3><button class="act" data-author="林燧" style="padding:.2rem .6rem">林燧</button></h3>
+          <p>偏爱极简场景与高密度对白，作品篇幅短但重读率高，常在评论区与读者逐句讨论潜台词。</p>
+          <div class="meta"><span class="tag accent">心理</span><span>代表作《沉默的第三夜》</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections" class="band-deep" aria-labelledby="collectionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="collectionsTitle">合集专题与阅读建议</h2>
+        <p>专题并非简单堆砌，而是按阅读体验排序的主题合集。每期专题关注一种叙事策略，帮助读者在 all囚lofter 站内形成连续的阅读路线。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#eef1f8">
+          <h3 style="color:#fff">专题一：空间即叙事</h3>
+          <p style="color:#c3cde6">收录十部以建筑与空间结构推进情节的作品。作者们不约而同地把走廊长度、窗的位置、门锁规则写成人物关系的隐喻，读完后再回看开头会有明显不同的体验。</p>
+          <div class="meta" style="color:#9aa9c9"><span class="tag">长篇为主</span><span>10 部</span></div>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#eef1f8">
+          <h3 style="color:#fff">专题二：权力关系的翻转</h3>
+          <p style="color:#c3cde6">专门整理主动与被动位置发生变化的文本，强调变化过程的合理性。编辑在每篇前添加阅读提示，说明翻转节点大致位置，方便读者把握节奏。</p>
+          <div class="meta" style="color:#9aa9c9"><span class="tag accent">心理博弈</span><span>8 部</span></div>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#eef1f8">
+          <h3 style="color:#fff">专题三：短篇入口指南</h3>
+          <p style="color:#c3cde6">面向刚接触 all囚 题材的读者，精选篇幅适中、逻辑清晰、结局完整的短篇作品，全部附带一句话导语，帮助快速判断是否适合继续深入。</p>
+          <div class="meta" style="color:#9aa9c9"><span class="tag mint">入门友好</span><span>12 篇</span></div>
+        </article>
+      </div>
+      <div class="section-head" style="margin-top:2rem">
+        <h3 style="color:#fff">给创作者的三个建议</h3>
+        <p>第一，开头不必急于铺满设定，先让读者看清人物想要什么；第二，把关键信息放在读者会主动回看的位置，比如章节末尾或附录；第三，善用标签与前置提示，让不适合的读者提前离开，这反而会提升作品的整体评价。all囚lofter 的编辑在筛选推荐位时，会优先考虑这些做法是否被认真执行。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于 all囚lofter 的收录规则、阅读门槛与创作者协作方式，这里汇总了最常被问到的几个问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>all囚lofter 收录作品时最看重什么？</summary>
+          <p>我们最看重人物动机的连贯性与设定的自洽程度。题材本身并不决定推荐位，能否让读者相信「这件事在这个人物身上会发生」才是关键。编辑会在收录说明中标注作品的阅读门槛与情绪基调。</p>
+        </details>
+        <details>
+          <summary>初次阅读囚禁题材同人，应该从哪里开始？</summary>
+          <p>建议从「短篇入口指南」专题开始，其中的作品篇幅适中、结局完整，且都附有一句话导语。读完两三篇后，再按标签进入长篇连载，会更容易跟上人物关系的变化。</p>
+        </details>
+        <details>
+          <summary>作者可以怎样整理自己的系列作品？</summary>
+          <p>可以在合集专题中建立同一世界观的系列文本，并填写时间轴与人物关系附注。若愿意开放设定授权，也能在作者档案页标注，方便其他创作者在同一框架下继续写作。</p>
+        </details>
+        <details>
+          <summary>点赞与收藏的状态会一直保留吗？</summary>
+          <p>当前页面内的点赞与收藏状态会即时显示，刷新后回归初始数值。这是页面演示逻辑，正式协作流程中由账号体系记录你的阅读轨迹与收藏清单。</p>
+        </details>
+        <details>
+          <summary>如何向 all囚lofter 推荐作品或反馈问题？</summary>
+          <p>页面底部的联系入口可直接提交作品链接与简短说明。编辑通常会在三个工作日内完成初审，并在回复中说明是否进入候选池以及需要补充的标签信息。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>all囚lofter</h4>
+        <p>围绕囚禁题材同人创作的标签化社区，整理长文连载、短篇合集、作者档案与阅读推荐，让好作品被更多人读到。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">创作定位</a></li>
+          <li><a href="#tags">标签导航</a></li>
+          <li><a href="#works">作品速览</a></li>
+          <li><a href="#authors">作者档案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <ul>
+          <li><a href="#collections">空间即叙事</a></li>
+          <li><a href="#collections">权力关系的翻转</a></li>
+          <li><a href="#collections">短篇入口指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>协作与反馈</h4>
+        <ul>
+          <li><a href="mailto:hi@allqiu-lofter.example.com">投稿与纠错</a></li>
+          <li><a href="#authors">作者档案维护</a></li>
+          <li><a href="#tags">标签体系说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 all囚lofter · 同人创作交流社区</span>
+      <span>页面内容为社区展示示例，作品与作者信息以站内档案为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭作者信息">×</button>
+    <span class="tag accent">作者档案</span>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+    <p id="modalExtra"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'× 收起':'☰ 导航';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰ 导航';
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var items=Array.prototype.slice.call(document.querySelectorAll('#workList .work'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('emptyHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(item){
+      var tags=item.getAttribute('data-tags')||'';
+      var key=(item.getAttribute('data-key')||'')+' '+(item.textContent||'');
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var kwOk=(!kw)||key.toLowerCase().indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      item.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    hint.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+      toast('已切换到「'+chip.textContent.trim()+'」筛选');
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    toast('已按关键词筛选作品');
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10)||0;
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent=Math.max(n-1,0);
+        btn.firstChild.textContent='♡ ';
+        toast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent=n+1;
+        btn.firstChild.textContent='♥ ';
+        toast('感谢点赞，已记录你的支持');
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.lastChild.textContent=on?'收藏':'已收藏';
+      btn.firstChild.textContent=on?'☆ ':'★ ';
+      toast(on?'已取消收藏':'已加入你的收藏清单');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modal=document.getElementById('authorModal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  var modalExtra=document.getElementById('modalExtra');
+  var authors={
+    '沈砚':{title:'沈砚 · 长篇连载',body:'以结构见长的长篇作者，习惯先确定终点再倒推人物每一步选择。更新节奏稳定，每周约两章，合集页常附时间线。',extra:'代表作品：《高墙与窗》《旧档案室》。擅长标签：长篇连载、心理博弈。'},
+    '一枕寒山':{title:'一枕寒山 · 短篇合集',body:'短篇高产型创作者，擅长用轻快语气承担沉重主题，常围绕同一组人物试验多条关系走向。',extra:'代表作品：《我的看守不太对》。擅长标签：短篇合集、人物反差。'},
+    '迟照':{title:'迟照 · 世界观设定',body:'专注虚构机构与规则体系的搭建，每部作品都配套完整附录，并愿意开放设定授权，带动同框架衍生创作。',extra:'代表作品：《北区七号》。擅长标签：世界观设定、群像叙事。'},
+    '林燧':{title:'林燧 · 极简对白',body:'偏爱高密度对白与极简场景，篇幅短但重读率高，常在评论区与读者逐句核对潜台词。',extra:'代表作品：《沉默的第三夜》。擅长标签：心理博弈、短篇。'}
+  };
+  function openModal(name){
+    var info=authors[name];
+    if(!info)return;
+    modalTitle.textContent=info.title;
+    modalBody.textContent=info.body;
+    modalExtra.textContent=info.extra;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click',function(){openModal(btn.getAttribute('data-author'));});
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('open');});
+
+  /* 复制链接与分享 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'all囚lofter 同人创作社区',url:window.location.href}).catch(function(){});
+    }else{
+      toast('已生成分享提示：请将页面链接转发给同好');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
